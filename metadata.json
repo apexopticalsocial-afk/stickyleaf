@@ -1,0 +1,6 @@
+{
+  "name": "StickyLeaf",
+  "description": "StickyLeaf — Top Shelf Dispensary & Street Drops. Exotic indoor flower weighed per gram, live-rosin gummies, CBD relief, heavyweight streetwear, and borosilicate glass gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
